@@ -1,0 +1,34 @@
+{
+  "template": "sticker",
+  "title": "新集标题 · 彩色贴纸风",
+  "topLabel": "知识小实验",
+  "outputName": "episode.mp4",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "theme": {
+    "cream": "#f7f1e3",
+    "creamDeep": "#efe6d2",
+    "green": "#29432f",
+    "tomato": "#c3422c",
+    "lemon": "#f6d76b",
+    "lawn": "#b9cd9a",
+    "lawnDeep": "#9fb884",
+    "ink": "#1f2b22"
+  },
+  "audio": "assets/audio/narration.mp3",
+  "bgm": "assets/audio/bgm/bgm_main.wav",
+  "script": "assets/narration.txt",
+  "silenceDb": -32,
+  "silenceMinDuration": 0.18,
+  "coverTime": 1.5,
+  "preview": {
+    "segments": [],
+    "fps": 12,
+    "scale": 0.3
+  },
+  "verifyCues": [],
+  "subtitleMaxCharsPerLine": 26,
+  "subtitleLines": {},
+  "stickers": {}
+}

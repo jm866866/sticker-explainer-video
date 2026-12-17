@@ -1,0 +1,50 @@
+/* 彩色贴纸风 · HyperFrames 设计令牌与中文字体声明 */
+@font-face {
+  font-family: 'HFNotoSansSC';
+  src: url('../assets/fonts/NotoSansSC-Regular.otf') format('opentype');
+  font-weight: 400 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'HFNotoSansSC';
+  src: url('../assets/fonts/NotoSansSC-Bold.otf') format('opentype');
+  font-weight: 700 900;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'HFCascadiaMono';
+  src: url('../assets/fonts/CascadiaMono.ttf') format('truetype');
+  font-weight: 400 700;
+  font-style: normal;
+}
+
+:root {
+  --stage-w: 1920px;
+  --stage-h: 1080px;
+  --cream: #f7f1e3;
+  --cream-deep: #efe6d2;
+  --green: #29432f;
+  --green-mid: #3d5c42;
+  --tomato: #c3422c;
+  --lemon: #f6d76b;
+  --lawn: #b9cd9a;
+  --lawn-deep: #9fb884;
+  --ink: #1f2b22;
+  --font-sans: 'HFNotoSansSC', sans-serif;
+  --font-mono: 'HFCascadiaMono', monospace;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: var(--stage-w);
+  height: var(--stage-h);
+  overflow: hidden;
+  background: var(--cream);
+  font-family: var(--font-sans);
+}

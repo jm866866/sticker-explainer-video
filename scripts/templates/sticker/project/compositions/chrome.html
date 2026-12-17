@@ -1,0 +1,125 @@
+<!-- 彩色贴纸风 · 常驻舞台底板、顶部栏目眉、进度点与右上角合规免责角标 -->
+<template>
+  <style>
+    @font-face {
+      font-family: 'HFNotoSansSC';
+      src: url('assets/fonts/NotoSansSC-Bold.otf') format('opentype');
+      font-weight: 700 900;
+      font-style: normal;
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: 'HFNotoSansSC', sans-serif;
+    }
+    .st-bg {
+      position: absolute;
+      inset: 0;
+      background: #f7f1e3;
+    }
+    .st-lawn {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 73%;
+      bottom: 0;
+      background-color: #b9cd9a;
+      background-image:
+        linear-gradient(to right, rgba(159, 184, 132, 0.55) 1.5px, transparent 1.5px),
+        linear-gradient(to bottom, rgba(159, 184, 132, 0.55) 1.5px, transparent 1.5px);
+      background-size: 60px 40px;
+      border-top: 6px solid rgba(159, 184, 132, 0.85);
+    }
+    #root.is-portrait .st-lawn {
+      top: 70.4%;
+    }
+    .st-header {
+      position: absolute;
+      left: 110px;
+      right: 72px;
+      top: 48px;
+      height: 44px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    #root.is-portrait .st-header {
+      left: 80px;
+      right: 48px;
+      top: 110px;
+      height: 40px;
+    }
+    .st-label {
+      font-size: 32px;
+      font-weight: 800;
+      color: rgba(41, 67, 47, 0.78);
+      letter-spacing: 4px;
+    }
+    #root.is-portrait .st-label {
+      font-size: 30px;
+    }
+    .st-right {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+    .st-progress {
+      width: 140px;
+      height: 8px;
+      border-radius: 999px;
+      background: rgba(41, 67, 47, 0.18);
+      overflow: hidden;
+    }
+    .st-progress-fill {
+      width: 100%;
+      height: 100%;
+      background: #29432f;
+      transform-origin: left center;
+    }
+    .st-disclaimer {
+      display: inline-flex;
+      align-items: center;
+      padding: 8px 20px;
+      border-radius: 999px;
+      background: rgba(41, 67, 47, 0.88);
+      color: #f7f1e3;
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1.2;
+      white-space: nowrap;
+    }
+    #root.is-portrait .st-disclaimer {
+      padding: 7px 16px;
+      font-size: 19px;
+    }
+  </style>
+  <div id="root" class="st-chrome" data-composition-id="chrome" data-width="1920" data-height="1080">
+    <div class="st-bg" data-layout-ignore></div>
+    <div class="st-lawn" data-layout-ignore></div>
+    <div class="st-header">
+      <span id="chrome-label" class="st-label" data-var-text="topLabel">知识小实验</span>
+      <div class="st-right">
+        <div class="st-progress" data-layout-ignore>
+          <div id="chrome-progress-fill" class="st-progress-fill"></div>
+        </div>
+        <span id="chrome-disclaimer" class="st-disclaimer" data-var-text="disclaimer">内容仅作科普，不构成任何投资建议</span>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const TOTAL_SCENES = 3;
+      const TOTAL_DURATION = 9;
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo(
+        "#chrome-progress-fill",
+        { scaleX: 1 / Math.max(1, TOTAL_SCENES) },
+        { scaleX: 1, duration: Math.max(0.5, TOTAL_DURATION), ease: "none" },
+        0,
+      );
+      window.__timelines["chrome"] = tl;
+    })();
+  </script>
+</template>

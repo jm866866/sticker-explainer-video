@@ -1,0 +1,40 @@
+{
+  "topic": "复利是怎么悄悄滚大的",
+  "formula": "futureValue = 1000 * ((1 + 0.08 / 12) ^ 120 - 1) / (0.08 / 12)",
+  "assumptions": {
+    "monthlyContribution": 1000,
+    "annualRate": 0.08,
+    "monthlyRate": 0.006666666666666667,
+    "months": 120,
+    "compounding": "monthly",
+    "contributionTiming": "end_of_month"
+  },
+  "numbers": {
+    "totalPrincipal": 120000,
+    "futureValue": 182946,
+    "totalInterest": 62946
+  },
+  "narrationClaims": [
+    {
+      "sentence": 2,
+      "claim": "每月定投 1000 元，年化收益 8%",
+      "matches": ["assumptions.monthlyContribution", "assumptions.annualRate"]
+    },
+    {
+      "sentence": 3,
+      "claim": "十年投入本金 12 万元",
+      "matches": ["numbers.totalPrincipal"]
+    },
+    {
+      "sentence": 4,
+      "claim": "按月度复利十年后本息约 18.3 万元",
+      "matches": ["numbers.futureValue"]
+    },
+    {
+      "sentence": 5,
+      "claim": "利息合计约 6.3 万元",
+      "matches": ["numbers.totalInterest"]
+    }
+  ],
+  "roundingNote": "口播稿中的「十八万三千元」「六万三」为 182946 元、62946 元的四舍五入口语表达。"
+}

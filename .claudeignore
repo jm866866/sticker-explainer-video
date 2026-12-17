@@ -1,0 +1,12 @@
+# 本地运行产物与大文件（Agent 读取时跳过）
+output/
+raw/
+out/
+assets/stickers/
+assets/audio/
+assets/fonts/
+node_modules/
+__pycache__/
+.pytest_cache/
+.venv/
+.env

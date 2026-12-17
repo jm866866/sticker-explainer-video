@@ -1,0 +1,14 @@
+# -*- coding: utf-8 -*-
+# scripts/ 下 Python 代码的外部依赖（要求 Python 3.10+，推荐 3.12+）。
+# 安装：pip install -r scripts/requirements.txt
+
+# —— 核心依赖 ——
+Pillow>=9.0        # 图像处理：封面渲染、贴纸切分/清理/抠图
+pytest>=7.0        # 回归测试（scripts/tests/）
+
+# —— 非 pip 可选工具（缺失不影响开箱门禁与封面生成） ——
+# * ffmpeg / ffprobe : 真实音频时间轴对齐（build_timeline.py）、预览 GIF、成片渲染
+# * Node.js >= 18    : 仅 HyperFrames 渲染环节需要（model.js 语法体检可选使用 node --check）
+# * HyperFrames CLI  : HyperFrames 视频渲染（npx hyperframes / 全局 hyperframes）
+#
+# 可选外部技能（写稿 / 配音 / 发布文案 / 封面契约）通过环境变量接入，见 .env.example。

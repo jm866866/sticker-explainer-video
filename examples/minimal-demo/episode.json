@@ -1,0 +1,26 @@
+{
+  "template": "sticker",
+  "title": "复利是怎么悄悄滚大的",
+  "topLabel": "知识小实验",
+  "outputName": "2026-01-01-compound-interest.mp4",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "theme": {
+    "cream": "#f7f1e3",
+    "creamDeep": "#efe6d2",
+    "green": "#29432f",
+    "tomato": "#c3422c",
+    "lemon": "#f6d76b",
+    "lawn": "#b9cd9a",
+    "lawnDeep": "#9fb884",
+    "ink": "#1f2b22"
+  },
+  "audio": "assets/audio/narration.mp3",
+  "bgm": "assets/audio/bgm/bgm_main.wav",
+  "script": "assets/narration.txt",
+  "audioSource": "skipped",
+  "subtitleMaxCharsPerLine": 26,
+  "sceneGroups": [[1, 2], [3, 4], [5, 6]],
+  "stickers": {}
+}
